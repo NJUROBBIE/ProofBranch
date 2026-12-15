@@ -1,0 +1,160 @@
+{
+  "summary": {
+    "scenarios": 11,
+    "ethCalls": 11,
+    "revertedTx": 10,
+    "callOnly": 1
+  },
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "sourceKeccak": "0xedfe00f402c2e9807ffd4e7e202aa36737b8cf17c30ddd67e3db0d5301a8ce8c",
+  "unit": "test wei",
+  "creditOrder": [
+    "sponsor",
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "cycle": {
+    "solved": true,
+    "best": 2,
+    "creditsBeforeWithdrawal": [
+      0,
+      501,
+      250,
+      250,
+      0
+    ],
+    "balanceAfterWithdrawal": 0
+  },
+  "cover": {
+    "solved": true,
+    "best": 2,
+    "creditsBeforeWithdrawal": [
+      0,
+      0,
+      250,
+      251,
+      502
+    ],
+    "balanceAfterWithdrawal": 0
+  },
+  "timeout": {
+    "solved": false,
+    "best": 3,
+    "creditsBeforeWithdrawal": [
+      751,
+      0,
+      250,
+      0,
+      0
+    ],
+    "balanceAfterWithdrawal": 0
+  },
+  "checks": [
+    {
+      "method": "close",
+      "eth_call": "no candidate",
+      "revertedTx": {
+        "hash": "0x6f68a0da5c4355afff0f4bec5003f76dcf1c4cfc9868dd4e7406c25a56bbbe6c",
+        "block": 2,
+        "status": 0,
+        "gas": 26789
+      }
+    },
+    {
+      "method": "candidate",
+      "eth_call": "not a clique",
+      "revertedTx": {
+        "hash": "0xb739570de490611ac9b23d06a642a1d37f6d59c1bf9f466506f3588c4f3d73b1",
+        "block": 5,
+        "status": 0,
+        "gas": 37723
+      }
+    },
+    {
+      "method": "candidate",
+      "eth_call": "missing or fresh commitment"
+    },
+    {
+      "method": "close",
+      "eth_call": "group has edge",
+      "revertedTx": {
+        "hash": "0xa2dfb4c0438eb57a6338eaee28c076dea563e8ac3998f18ecf142463a13fac52",
+        "block": 10,
+        "status": 0,
+        "gas": 46865
+      }
+    },
+    {
+      "method": "close",
+      "eth_call": "invalid group",
+      "revertedTx": {
+        "hash": "0x02567f68af87a64e37c419a2b11a5eda2e1982326f6fb23e9b885ec415f6106c",
+        "block": 14,
+        "status": 0,
+        "gas": 49866
+      }
+    },
+    {
+      "method": "close",
+      "eth_call": "not live",
+      "revertedTx": {
+        "hash": "0x51565fb39fb0f349f2b06b07b29fe109e8c890ebfee847ea7e59a24547b7d27a",
+        "block": 17,
+        "status": 0,
+        "gas": 29210
+      }
+    },
+    {
+      "method": "withdraw",
+      "eth_call": "cannot withdraw",
+      "revertedTx": {
+        "hash": "0xbd773fbf0ea4bfc83923ecb41e7b788fda2c82eed623f5e693bd7f73bf879927",
+        "block": 23,
+        "status": 0,
+        "gas": 25781
+      }
+    },
+    {
+      "method": "candidate",
+      "eth_call": "no improvement",
+      "revertedTx": {
+        "hash": "0xdf539e94d12ccf1f33b23035bb1a52ce8b1a5823f8aa8eee179bc8087370bcfa",
+        "block": 29,
+        "status": 0,
+        "gas": 29092
+      }
+    },
+    {
+      "method": "close",
+      "eth_call": "test hits multiple targets",
+      "revertedTx": {
+        "hash": "0x48644482b4873e3039b3b5bf7af04728063aa7d4b5d8b9c8e2191c24ec7ab238",
+        "block": 32,
+        "status": 0,
+        "gas": 47252
+      }
+    },
+    {
+      "method": "close",
+      "eth_call": "bound too low",
+      "revertedTx": {
+        "hash": "0x3d1b3223e9939785dae0a5a8f9cc7e3173f50208a60178d9394ac527fcdd1b54",
+        "block": 35,
+        "status": 0,
+        "gas": 51766
+      }
+    },
+    {
+      "method": "close",
+      "eth_call": "invalid target packing",
+      "revertedTx": {
+        "hash": "0x6f10fcc85d621026da36562d571bb97c8c10c2a34d53b986523de1d6d40aaee2",
+        "block": 39,
+        "status": 0,
+        "gas": 44468
+      }
+    }
+  ]
+}

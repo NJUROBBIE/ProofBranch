@@ -1,0 +1,71 @@
+{
+  "mode": "Single-writer SQLite accounting replay only",
+  "summary": {
+    "trials": 4,
+    "optimum": {
+      "clique": 5,
+      "cover": 6
+    },
+    "creditsMatch": true,
+    "actions": 34,
+    "duplicatesRejected": 17
+  },
+  "trials": [
+    {
+      "task": "clique",
+      "handoff": false,
+      "best": 5,
+      "credits": [
+        0,
+        524288,
+        524288,
+        0,
+        0
+      ],
+      "actions": 2,
+      "duplicatesRejected": 1
+    },
+    {
+      "task": "clique",
+      "handoff": true,
+      "best": 5,
+      "credits": [
+        0,
+        524288,
+        0,
+        0,
+        524288
+      ],
+      "actions": 4,
+      "duplicatesRejected": 2
+    },
+    {
+      "task": "cover",
+      "handoff": false,
+      "best": 6,
+      "credits": [
+        0,
+        524288,
+        524288,
+        0,
+        0
+      ],
+      "actions": 14,
+      "duplicatesRejected": 7
+    },
+    {
+      "task": "cover",
+      "handoff": true,
+      "best": 6,
+      "credits": [
+        0,
+        524288,
+        0,
+        0,
+        524288
+      ],
+      "actions": 14,
+      "duplicatesRejected": 7
+    }
+  ]
+}

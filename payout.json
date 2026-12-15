@@ -1,0 +1,61 @@
+{
+  "unit": "local test wei",
+  "runs": [
+    {
+      "mode": "clique",
+      "locked": true,
+      "afterDeploy": 1,
+      "afterClaims": 1,
+      "postDeploymentTransactions": 6,
+      "claims": [
+        {
+          "role": "finder",
+          "credit": 524288,
+          "gas": 45872,
+          "feeWei": "26748355497344",
+          "deltaWei": "-26748354973056",
+          "grossReceived": 524288,
+          "hash": "0x14c14bbd62da026055f9ff7ae19b4903fd7683f3a6a76d701400a61c73381f78"
+        },
+        {
+          "role": "prover",
+          "credit": 524288,
+          "gas": 45872,
+          "feeWei": "23415036066592",
+          "deltaWei": "-23415035542304",
+          "grossReceived": 524288,
+          "hash": "0x986f3f79d7147cb166110885f1634b2f332852590db41d8a9d24f3ad969cc9b1"
+        }
+      ],
+      "remainingBalance": 0
+    },
+    {
+      "mode": "cover",
+      "locked": true,
+      "afterDeploy": 1,
+      "afterClaims": 1,
+      "postDeploymentTransactions": 24,
+      "claims": [
+        {
+          "role": "finder",
+          "credit": 524288,
+          "gas": 45872,
+          "feeWei": "2450397376800",
+          "deltaWei": "-2450396852512",
+          "grossReceived": 524288,
+          "hash": "0xe7f4aa9e50a572d21f187a04e783a03d14590e637c4cb691362a8546d4f5c15b"
+        },
+        {
+          "role": "prover",
+          "credit": 524288,
+          "gas": 45872,
+          "feeWei": "2145034445344",
+          "deltaWei": "-2145033921056",
+          "grossReceived": 524288,
+          "hash": "0xd5598ff4844ab441e0bf5ddaa9ce7d9b5607858824421e0d5e017724666a0f20"
+        }
+      ],
+      "remainingBalance": 0
+    }
+  ]
+}

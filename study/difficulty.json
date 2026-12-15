@@ -1,0 +1,437 @@
+{
+  "scope": "Offline proof size at a fixed optimum. Each binary split adds one leaf.",
+  "cover": {
+    "best": 6,
+    "rule": "Close if unreachable or chosen count plus maximum packing reaches best. Otherwise minimize 1 + exclude splits + include splits over all remaining tests.",
+    "statesEvaluated": 19772,
+    "root": {
+      "minSplits": 6,
+      "minLeaves": 7,
+      "direct": false,
+      "lowerBound": 5,
+      "maxPacking": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "optimalFirstPivots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "firstSplits": [
+      {
+        "pivot": 0,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 1,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 2,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 3,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 4,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 5,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 6,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 7,
+        "exclude": {
+          "minSplits": 3,
+          "minLeaves": 4,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "include": {
+          "minSplits": 2,
+          "minLeaves": 3,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 6,
+          "minLeaves": 7
+        }
+      },
+      {
+        "pivot": 8,
+        "exclude": {
+          "minSplits": 0,
+          "minLeaves": 1,
+          "direct": true,
+          "unreachable": [
+            0
+          ],
+          "certificate": []
+        },
+        "include": {
+          "minSplits": 6,
+          "minLeaves": 7,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 7,
+          "minLeaves": 8
+        }
+      },
+      {
+        "pivot": 9,
+        "exclude": {
+          "minSplits": 0,
+          "minLeaves": 1,
+          "direct": true,
+          "unreachable": [
+            1
+          ],
+          "certificate": []
+        },
+        "include": {
+          "minSplits": 6,
+          "minLeaves": 7,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 7,
+          "minLeaves": 8
+        }
+      },
+      {
+        "pivot": 10,
+        "exclude": {
+          "minSplits": 0,
+          "minLeaves": 1,
+          "direct": true,
+          "unreachable": [
+            2
+          ],
+          "certificate": []
+        },
+        "include": {
+          "minSplits": 6,
+          "minLeaves": 7,
+          "direct": false,
+          "lowerBound": 5,
+          "maxPacking": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        "totalIncludingSplit": {
+          "minSplits": 7,
+          "minLeaves": 8
+        }
+      }
+    ],
+    "rewardComparison": {
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scope": "Exclude share before rounding, averaged over optional first pivots of one instance.",
+      "reference": "exclude.minLeaves / (exclude.minLeaves + include.minLeaves)",
+      "referenceShare": "4/7",
+      "excludeShares": {
+        "equal": "1/2",
+        "boundaryCombinations": "3/4",
+        "uncoveredTargets": "11/18"
+      },
+      "meanAbsoluteError": {
+        "equal": 0.07142857142857142,
+        "boundaryCombinations": 0.17857142857142858,
+        "uncoveredTargets": 0.03968253968253968
+      },
+      "exactMeanAbsoluteError": {
+        "equal": "1/14",
+        "boundaryCombinations": "5/28",
+        "uncoveredTargets": "5/126"
+      }
+    }
+  },
+  "clique": {
+    "best": 5,
+    "rule": "Verify independent partitions from session-clique.json at the root and experiment.json after splitting on 33. No coloring search.",
+    "root": {
+      "minSplits": 0,
+      "minLeaves": 1,
+      "direct": true,
+      "upperBound": 5,
+      "groups": 5
+    },
+    "firstSplits": [
+      {
+        "pivot": 33,
+        "exclude": {
+          "minSplits": 0,
+          "minLeaves": 1,
+          "direct": true,
+          "upperBound": 5,
+          "groups": 5
+        },
+        "include": {
+          "minSplits": 0,
+          "minLeaves": 1,
+          "direct": true,
+          "upperBound": 4,
+          "groups": 3
+        },
+        "totalIncludingSplit": {
+          "minSplits": 1,
+          "minLeaves": 2
+        }
+      }
+    ]
+  }
+}

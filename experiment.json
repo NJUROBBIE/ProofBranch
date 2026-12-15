@@ -1,0 +1,1356 @@
+{
+  "reference": {
+    "clique": 5,
+    "cover": 6
+  },
+  "trials": [
+    {
+      "task": "clique",
+      "handoff": false,
+      "best": 5,
+      "items": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "rootBound": 5,
+      "rootCertificate": [
+        [
+          2,
+          6,
+          10,
+          12,
+          17,
+          25,
+          33
+        ],
+        [
+          4,
+          7,
+          9,
+          13,
+          16,
+          27,
+          32
+        ],
+        [
+          0,
+          14,
+          20,
+          24,
+          26,
+          28,
+          30
+        ],
+        [
+          1,
+          5,
+          8,
+          11,
+          18,
+          22,
+          29
+        ],
+        [
+          3,
+          15,
+          19,
+          21,
+          23,
+          31
+        ]
+      ],
+      "splits": 0,
+      "closes": 1,
+      "transactions": 5,
+      "deployment": 2356699,
+      "runGas": 424899,
+      "totalGas": 2781598,
+      "credits": [
+        0,
+        524288,
+        524288,
+        0,
+        0
+      ],
+      "stale": null,
+      "trace": [
+        {
+          "actor": 1,
+          "blockBefore": 1,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "candidate",
+            "items": [
+              0,
+              1,
+              2,
+              3,
+              7
+            ]
+          },
+          "status": "accepted",
+          "reason": "candidate",
+          "receipts": [
+            {
+              "block": 2,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0xaddcb4fba2aaf35cce85ab59045064e89708add45ca7502e1f99b7a937fb29b0"
+            },
+            {
+              "block": 3,
+              "method": "candidate",
+              "gas": 131514,
+              "hash": "0x7fbde0857904a37e57c65d45ad33d6ab0cbc18f0315bc1c308cbfee3a16a17ee"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 3,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "proof",
+            "id": 1,
+            "certificate": [
+              [
+                2,
+                6,
+                10,
+                12,
+                17,
+                25,
+                33
+              ],
+              [
+                4,
+                7,
+                9,
+                13,
+                16,
+                27,
+                32
+              ],
+              [
+                0,
+                14,
+                20,
+                24,
+                26,
+                28,
+                30
+              ],
+              [
+                1,
+                5,
+                8,
+                11,
+                18,
+                22,
+                29
+              ],
+              [
+                3,
+                15,
+                19,
+                21,
+                23,
+                31
+              ]
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 4,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x833fa49bf2fd9e9e29d79806841cbaeef381ade58e198df4aeecaea074be0ca7"
+            },
+            {
+              "block": 5,
+              "method": "close",
+              "gas": 196951,
+              "hash": "0x2588a367780b973889f20889044d25d5dd23996d6e1de2143b3965b774214cd8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "clique",
+      "handoff": true,
+      "best": 5,
+      "items": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "rootBound": 5,
+      "rootCertificate": [
+        [
+          2,
+          6,
+          10,
+          12,
+          17,
+          25,
+          33
+        ],
+        [
+          4,
+          7,
+          9,
+          13,
+          16,
+          27,
+          32
+        ],
+        [
+          0,
+          14,
+          20,
+          24,
+          26,
+          28,
+          30
+        ],
+        [
+          1,
+          5,
+          8,
+          11,
+          18,
+          22,
+          29
+        ],
+        [
+          3,
+          15,
+          19,
+          21,
+          23,
+          31
+        ]
+      ],
+      "splits": 1,
+      "closes": 2,
+      "transactions": 8,
+      "deployment": 2356699,
+      "runGas": 785651,
+      "totalGas": 3142350,
+      "credits": [
+        0,
+        524288,
+        0,
+        0,
+        524288
+      ],
+      "stale": {
+        "status": "stale",
+        "reason": "target inactive",
+        "receipts": []
+      },
+      "trace": [
+        {
+          "actor": 1,
+          "blockBefore": 1,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "candidate",
+            "items": [
+              0,
+              1,
+              2,
+              3,
+              7
+            ]
+          },
+          "status": "accepted",
+          "reason": "candidate",
+          "receipts": [
+            {
+              "block": 2,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x91322828ad705d8768a9999b4dac239d8ce7309148bb8a7ac78e1d6ed9908bbf"
+            },
+            {
+              "block": 3,
+              "method": "candidate",
+              "gas": 131514,
+              "hash": "0x98a437304938de715814a03434bb207bab9045f806be9e5d5342f46306dbdac6"
+            }
+          ]
+        },
+        {
+          "actor": 3,
+          "blockBefore": 3,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "split",
+            "id": 1,
+            "pivot": 33
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 4,
+              "method": "split",
+              "gas": 205583,
+              "hash": "0x2396244c58043a3d6f58c44a56f8ef446db52d8c10108e1f85c7de414ea8dc86"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 4,
+          "openBefore": [
+            2,
+            3
+          ],
+          "action": {
+            "type": "proof",
+            "id": 2,
+            "certificate": [
+              [
+                4,
+                7,
+                13,
+                15,
+                17,
+                23,
+                31
+              ],
+              [
+                3,
+                5,
+                8,
+                14,
+                21,
+                24,
+                26
+              ],
+              [
+                2,
+                6,
+                19,
+                20,
+                25,
+                30
+              ],
+              [
+                1,
+                9,
+                10,
+                11,
+                12,
+                28,
+                32
+              ],
+              [
+                0,
+                16,
+                18,
+                22,
+                27,
+                29
+              ]
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 5,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0xcbeb1a9934588229543d9fc7ca56475bd04eb6cd88e5be8fac2a9021e7fc6cea"
+            },
+            {
+              "block": 6,
+              "method": "close",
+              "gas": 173362,
+              "hash": "0x2a14f8e936767dc6949725f0ca1aaf0f6e75502ffc3d93ae4d87477baaf09d5d"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 6,
+          "openBefore": [
+            3
+          ],
+          "action": {
+            "type": "proof",
+            "id": 3,
+            "certificate": [
+              [
+                9,
+                13,
+                19,
+                27,
+                28,
+                32
+              ],
+              [
+                14,
+                18,
+                22,
+                29,
+                30,
+                31
+              ],
+              [
+                8,
+                15,
+                20,
+                23,
+                26
+              ]
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 7,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x51ae2bfe32af7d3ceafb9158d906c6b054a3dbc97862ae03e481935c428fde43"
+            },
+            {
+              "block": 8,
+              "method": "close",
+              "gas": 130541,
+              "hash": "0x5e4d6dffa721e224092983a33e9cd717af94ace6416629893a6c9ad52661b8de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "cover",
+      "handoff": false,
+      "best": 6,
+      "items": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "rootBound": 5,
+      "rootCertificate": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "splits": 6,
+      "closes": 7,
+      "transactions": 23,
+      "deployment": 1748607,
+      "runGas": 2423942,
+      "totalGas": 4172549,
+      "credits": [
+        0,
+        524288,
+        524288,
+        0,
+        0
+      ],
+      "stale": null,
+      "trace": [
+        {
+          "actor": 1,
+          "blockBefore": 1,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "candidate",
+            "items": [
+              0,
+              3,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "status": "accepted",
+          "reason": "candidate",
+          "receipts": [
+            {
+              "block": 2,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0xe22cc769381919cbd6557a7857a190ff83de0dd14f1eca76b845fde1dbe8a181"
+            },
+            {
+              "block": 3,
+              "method": "candidate",
+              "gas": 132747,
+              "hash": "0xfd1415a0e452bfa16c1f46fbf0b0e3a1feefec38986bcabf964d661813187b20"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 3,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "split",
+            "id": 1,
+            "pivot": 0
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 4,
+              "method": "split",
+              "gas": 201281,
+              "hash": "0xfdb4b343fb55a0515bb41189c5b87c4793e35e5c8b6aaa43c9bfa2d57e9624b3"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 4,
+          "openBefore": [
+            2,
+            3
+          ],
+          "action": {
+            "type": "split",
+            "id": 2,
+            "pivot": 1
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 5,
+              "method": "split",
+              "gas": 201293,
+              "hash": "0x708192f36253bd3d70fd1ece8f34556f9bf3ef7efd6eb3dfbc72de6a48a40166"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 5,
+          "openBefore": [
+            3,
+            4,
+            5
+          ],
+          "action": {
+            "type": "proof",
+            "id": 4,
+            "certificate": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 6,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0xe46a38bc527711588b067e588242c161894655ac4e65df328e7a935b36b2aebd"
+            },
+            {
+              "block": 7,
+              "method": "close",
+              "gas": 98900,
+              "hash": "0x8dba10b18f484a0b53af500d3215472d7bf854781aa0f7e76ba13c970996a9ac"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 7,
+          "openBefore": [
+            3,
+            5
+          ],
+          "action": {
+            "type": "split",
+            "id": 3,
+            "pivot": 3
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 8,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x7c31b0ad448084e09793cc752b0b1572c89ab18add4f4cfded2543e1a9357dd9"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 8,
+          "openBefore": [
+            5,
+            6,
+            7
+          ],
+          "action": {
+            "type": "proof",
+            "id": 7,
+            "certificate": [
+              0,
+              1,
+              2,
+              8
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 9,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x70c0625f2eec040a2380500ed78108c3a38cf0f06937c46da9f12993d0c26a2e"
+            },
+            {
+              "block": 10,
+              "method": "close",
+              "gas": 86758,
+              "hash": "0x33f0842cf2872a46121772282b3d201e38b7ab63f8a2bf280095fe0c1bd27fa8"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 10,
+          "openBefore": [
+            5,
+            6
+          ],
+          "action": {
+            "type": "split",
+            "id": 5,
+            "pivot": 2
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 11,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x373299a872cb9bf4ff68db99dd09ad7eb727132aefd17097c89b3e7d510aac2f"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 11,
+          "openBefore": [
+            6,
+            8,
+            9
+          ],
+          "action": {
+            "type": "proof",
+            "id": 9,
+            "certificate": [
+              0,
+              1,
+              2,
+              8
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 12,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x3dcbf3c50d4daa274a05f3eb74ac37e5b3bf69927e8ec74b759638fafcfcb40f"
+            },
+            {
+              "block": 13,
+              "method": "close",
+              "gas": 84299,
+              "hash": "0xe60d6df9eeb4e0ec9aeadc758298b4c9fe2d57a10a9df1a4f197f8d59bf9836b"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 13,
+          "openBefore": [
+            6,
+            8
+          ],
+          "action": {
+            "type": "split",
+            "id": 6,
+            "pivot": 5
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 14,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x9e86107bce3a021f807b3386b7aed9c466b2771ffd87ee454cca953cac171fd7"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 14,
+          "openBefore": [
+            8,
+            10,
+            11
+          ],
+          "action": {
+            "type": "proof",
+            "id": 10,
+            "certificate": [
+              0,
+              1,
+              2,
+              4,
+              10
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 15,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x59e4c5a6e13f34eb7b67c2e2097fb2d3abfb1824a893cb5ccdb7f0454faa88d7"
+            },
+            {
+              "block": 16,
+              "method": "close",
+              "gas": 81710,
+              "hash": "0x0ac784f970f7f7cfb2158de0a97c9bbec5cada8c70acf95e44876c5258001153"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 16,
+          "openBefore": [
+            8,
+            11
+          ],
+          "action": {
+            "type": "proof",
+            "id": 11,
+            "certificate": [
+              0,
+              1,
+              2,
+              6
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 17,
+              "method": "commit",
+              "gas": 48193,
+              "hash": "0x43c7d9901b301679ec0f9fa35f57701d25c4c4ce67c45f796b7f58dc52a1e301"
+            },
+            {
+              "block": 18,
+              "method": "close",
+              "gas": 84612,
+              "hash": "0x56e5023e976b313496b78dcb19ac059f036e72a87639acb7931359358896a034"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 18,
+          "openBefore": [
+            8
+          ],
+          "action": {
+            "type": "split",
+            "id": 8,
+            "pivot": 4
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 19,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x54e50c39fa660fbff839d12fb4ef9c3aca7ea1317ac282d056d2c8543c4925cf"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 19,
+          "openBefore": [
+            12,
+            13
+          ],
+          "action": {
+            "type": "proof",
+            "id": 12,
+            "certificate": [
+              0,
+              1,
+              2,
+              4,
+              9
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 20,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x6782efaaefa46d160550adfa57be5795bd3d959c5166f3a5b0b99dfe9a7d8c4d"
+            },
+            {
+              "block": 21,
+              "method": "close",
+              "gas": 79439,
+              "hash": "0x1f2618d0fe01536684f8ca4ab5900b7789140717d6975842363a43f2dd88617f"
+            }
+          ]
+        },
+        {
+          "actor": 2,
+          "blockBefore": 21,
+          "openBefore": [
+            13
+          ],
+          "action": {
+            "type": "proof",
+            "id": 13,
+            "certificate": [
+              0,
+              1,
+              2,
+              6
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 22,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0xf4c6fc945ed09a319e4ac7de08db952ddfdc684cc9e27e8c2020e64777fc000a"
+            },
+            {
+              "block": 23,
+              "method": "close",
+              "gas": 102419,
+              "hash": "0xd5c86307eb9274ae9d75a169ebcb1f6a869a033845a9b9cda078096e4420894f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "cover",
+      "handoff": true,
+      "best": 6,
+      "items": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "rootBound": 5,
+      "rootCertificate": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "splits": 6,
+      "closes": 7,
+      "transactions": 23,
+      "deployment": 1748607,
+      "runGas": 2423978,
+      "totalGas": 4172585,
+      "credits": [
+        0,
+        524288,
+        0,
+        0,
+        524288
+      ],
+      "stale": {
+        "status": "stale",
+        "reason": "target inactive",
+        "receipts": []
+      },
+      "trace": [
+        {
+          "actor": 1,
+          "blockBefore": 1,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "candidate",
+            "items": [
+              0,
+              3,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "status": "accepted",
+          "reason": "candidate",
+          "receipts": [
+            {
+              "block": 2,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x8ca7bcb7779835d66928699e8128b521bdc4b91bdfe8856136a2832fbdbb7700"
+            },
+            {
+              "block": 3,
+              "method": "candidate",
+              "gas": 132747,
+              "hash": "0xe6513fca9cdfac079b82958a064e9920835c58d27d12d50d7a05c6bb25f21389"
+            }
+          ]
+        },
+        {
+          "actor": 3,
+          "blockBefore": 3,
+          "openBefore": [
+            1
+          ],
+          "action": {
+            "type": "split",
+            "id": 1,
+            "pivot": 0
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 4,
+              "method": "split",
+              "gas": 201281,
+              "hash": "0xbdba034e7d09f67a6ecdda34bae8062101fdf06548e7dc1b9ba44713520dffe6"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 4,
+          "openBefore": [
+            2,
+            3
+          ],
+          "action": {
+            "type": "split",
+            "id": 2,
+            "pivot": 1
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 5,
+              "method": "split",
+              "gas": 201293,
+              "hash": "0x67a06ec94d659ff76bf8fae436d3741b9b4894f4e96c014d132b73802bcdaeff"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 5,
+          "openBefore": [
+            3,
+            4,
+            5
+          ],
+          "action": {
+            "type": "proof",
+            "id": 4,
+            "certificate": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 6,
+              "method": "commit",
+              "gas": 48205,
+              "hash": "0x170c89db8a3ef7250eafbe35be1f9fa1e00827b5c416da76affbd0b493bcf055"
+            },
+            {
+              "block": 7,
+              "method": "close",
+              "gas": 98900,
+              "hash": "0x6ddd351d8e0830aa8dfcd7381376e45a0c962a733cc435f4add94d5686112803"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 7,
+          "openBefore": [
+            3,
+            5
+          ],
+          "action": {
+            "type": "split",
+            "id": 3,
+            "pivot": 3
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 8,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x339a729bb9f7d1aba2909309b91c73f0ea145a10a81119e25b1c8e407b4af34d"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 8,
+          "openBefore": [
+            5,
+            6,
+            7
+          ],
+          "action": {
+            "type": "proof",
+            "id": 7,
+            "certificate": [
+              0,
+              1,
+              2,
+              8
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 9,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x3a97fe1d26d933693bef553df63a5852afae8671a3bacf0198d894edc0793a3c"
+            },
+            {
+              "block": 10,
+              "method": "close",
+              "gas": 86770,
+              "hash": "0x5b387b90ba4083e77396fbb26217a9c903389d5844c39e1767f162b6879a4c70"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 10,
+          "openBefore": [
+            5,
+            6
+          ],
+          "action": {
+            "type": "split",
+            "id": 5,
+            "pivot": 2
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 11,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x5e8d228c8c0ae6615367ec126eb3e662c60b211b86bf661a8e887743d72efa08"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 11,
+          "openBefore": [
+            6,
+            8,
+            9
+          ],
+          "action": {
+            "type": "proof",
+            "id": 9,
+            "certificate": [
+              0,
+              1,
+              2,
+              8
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 12,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x3e27ba42064e6b214d7760eeea5254131ee9359fc96e714d2cfca4ac8b9f5869"
+            },
+            {
+              "block": 13,
+              "method": "close",
+              "gas": 84299,
+              "hash": "0x1c75e22d80be5759bf16f4ad868acf6a1917dab6ab2b3f08a01dbafec92c225d"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 13,
+          "openBefore": [
+            6,
+            8
+          ],
+          "action": {
+            "type": "split",
+            "id": 6,
+            "pivot": 5
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 14,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0x090046bda845521c8ee8681695e7f6cbb7de753441fbccf17fde18fbabe4ed54"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 14,
+          "openBefore": [
+            8,
+            10,
+            11
+          ],
+          "action": {
+            "type": "proof",
+            "id": 10,
+            "certificate": [
+              0,
+              1,
+              2,
+              4,
+              10
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 15,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x7971e7cf907fa184fa5a9a8588a5f2f51878e153f47beabc0da1582830cd640e"
+            },
+            {
+              "block": 16,
+              "method": "close",
+              "gas": 81722,
+              "hash": "0xc4c63c3fc6e038f0f8f3004cc2b7fd574cf995a3c1391644866ee941a50a159a"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 16,
+          "openBefore": [
+            8,
+            11
+          ],
+          "action": {
+            "type": "proof",
+            "id": 11,
+            "certificate": [
+              0,
+              1,
+              2,
+              6
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 17,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0x44cfdcd95b731d38d4935987cb0a2f828f451feda853264b54a8d47d09c57fae"
+            },
+            {
+              "block": 18,
+              "method": "close",
+              "gas": 84612,
+              "hash": "0x482d182afadc9f8a42934e3c33e74dda730d453b2b8800a5087df3bbb94f74e2"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 18,
+          "openBefore": [
+            8
+          ],
+          "action": {
+            "type": "split",
+            "id": 8,
+            "pivot": 4
+          },
+          "status": "accepted",
+          "reason": "split",
+          "receipts": [
+            {
+              "block": 19,
+              "method": "split",
+              "gas": 221193,
+              "hash": "0xa682dc9b9f03961b3f615e9da801ecdf428d93429f891ef0542f3e56cde47cc1"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 19,
+          "openBefore": [
+            12,
+            13
+          ],
+          "action": {
+            "type": "proof",
+            "id": 12,
+            "certificate": [
+              0,
+              1,
+              2,
+              4,
+              9
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 20,
+              "method": "commit",
+              "gas": 48217,
+              "hash": "0xb36d7fbf7cd42480d3c8a4ee69a283073fa1041b52b00ff7454cc7a3149ed972"
+            },
+            {
+              "block": 21,
+              "method": "close",
+              "gas": 79451,
+              "hash": "0xba88f5608d4a475889b3d008ed9139e2785583d922be33528292a9051f4a0b9a"
+            }
+          ]
+        },
+        {
+          "actor": 4,
+          "blockBefore": 21,
+          "openBefore": [
+            13
+          ],
+          "action": {
+            "type": "proof",
+            "id": 13,
+            "certificate": [
+              0,
+              1,
+              2,
+              6
+            ]
+          },
+          "status": "accepted",
+          "reason": "proof",
+          "receipts": [
+            {
+              "block": 22,
+              "method": "commit",
+              "gas": 48205,
+              "hash": "0xa4e1fc13e8254df804ae2e0545b429e7b8dd13ad913e314563ec34da8fdbbde8"
+            },
+            {
+              "block": 23,
+              "method": "close",
+              "gas": 102419,
+              "hash": "0x884c272529a78ea1d14ce82929b579b80691fc9003b7e564b0de0878893d8e10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

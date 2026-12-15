@@ -1,0 +1,355 @@
+{
+  "failures": [
+    {
+      "variant": "original",
+      "cap": 1,
+      "preservedLeaves": 6,
+      "repeatedLeaves": 1,
+      "creditBeforeRetry": 491520,
+      "wastedGas": 95399,
+      "allGas": 4359438,
+      "failure": {
+        "method": "close",
+        "actor": 4,
+        "block": 23,
+        "gas": 47182,
+        "bytes": 164,
+        "ok": false,
+        "hash": "0x3e610770333a83e33f51e347d2c3810d963c2d35339e44480e1d49b17438b754"
+      }
+    },
+    {
+      "variant": "bundle",
+      "cap": 1,
+      "preservedLeaves": 6,
+      "repeatedLeaves": 1,
+      "creditBeforeRetry": 491520,
+      "wastedGas": 92238,
+      "allGas": 3946173,
+      "failure": {
+        "method": "close",
+        "actor": 4,
+        "block": 23,
+        "gas": 44043,
+        "bytes": 196,
+        "ok": false,
+        "hash": "0xe513bde21a6fe4ab3396ed8c578ae2044c2de2610b3f0e8fa67323f01368a161"
+      }
+    },
+    {
+      "variant": "bundle",
+      "cap": 4,
+      "preservedLeaves": 4,
+      "repeatedLeaves": 3,
+      "creditBeforeRetry": 262144,
+      "wastedGas": 130704,
+      "allGas": 2990911,
+      "failure": {
+        "method": "close",
+        "actor": 4,
+        "block": 8,
+        "gas": 82509,
+        "bytes": 388,
+        "ok": false,
+        "hash": "0x2ae892127c92d806c4830bc9fd36dbc5ad6ecddd246ad3279bdbe18c8434cec6"
+      }
+    },
+    {
+      "variant": "bundle",
+      "cap": 7,
+      "preservedLeaves": 0,
+      "repeatedLeaves": 7,
+      "creditBeforeRetry": 0,
+      "wastedGas": 167380,
+      "allGas": 2826851,
+      "failure": {
+        "method": "close",
+        "actor": 4,
+        "block": 5,
+        "gas": 119185,
+        "bytes": 772,
+        "ok": false,
+        "hash": "0x1139928f0b34228985c2ffbc2cae68981f01db7f7622dbc61cdd97f13d0d0177"
+      }
+    },
+    {
+      "variant": "work",
+      "cap": 7,
+      "preservedLeaves": 0,
+      "repeatedLeaves": 7,
+      "creditBeforeRetry": 0,
+      "wastedGas": 167380,
+      "allGas": 2928225,
+      "failure": {
+        "method": "close",
+        "actor": 4,
+        "block": 5,
+        "gas": 119185,
+        "bytes": 772,
+        "ok": false,
+        "hash": "0xf6f606a4ccaaac1f3034337dd0546afb42fc412e48d84d2b31096e2a195f262c"
+      }
+    }
+  ],
+  "mandatory": [
+    {
+      "variant": "weighted",
+      "rejected": [
+        {
+          "method": "split",
+          "actor": 5,
+          "block": 4,
+          "gas": 28769,
+          "bytes": 68,
+          "ok": false,
+          "hash": "0x39491990f7202c647a31ed56f7e0a6ca51993b3ede91ac5a4cf612a57dbe9bc3"
+        },
+        {
+          "method": "split",
+          "actor": 5,
+          "block": 5,
+          "gas": 28769,
+          "bytes": 68,
+          "ok": false,
+          "hash": "0xf9776d3e457a6029f4d5e9840f1485161ccf360adb1a71b8c2bc765946d8a073"
+        },
+        {
+          "method": "split",
+          "actor": 5,
+          "block": 6,
+          "gas": 28769,
+          "bytes": 68,
+          "ok": false,
+          "hash": "0x6eed7a7ab63e782f3be8817d8878d7a4df49012771b9c5a313fe5fa1f3f3edec"
+        }
+      ],
+      "credits": [
+        0,
+        524288,
+        0,
+        0,
+        524288,
+        0
+      ]
+    },
+    {
+      "variant": "work",
+      "rejected": [
+        {
+          "method": "split",
+          "actor": 5,
+          "block": 4,
+          "gas": 28769,
+          "bytes": 68,
+          "ok": false,
+          "hash": "0x3d9859cf9ad22c3c328ab5332262bcf1efd66d1f85426f3065e712ebcc9e5ec5"
+        },
+        {
+          "method": "split",
+          "actor": 5,
+          "block": 5,
+          "gas": 28769,
+          "bytes": 68,
+          "ok": false,
+          "hash": "0xa918195ee0ba3eb3c9defc0b0070347ce1b3ef5700a892bf4a0ae2e0061aedb5"
+        },
+        {
+          "method": "split",
+          "actor": 5,
+          "block": 6,
+          "gas": 28769,
+          "bytes": 68,
+          "ok": false,
+          "hash": "0xc812b9f433209087ca8807d27d860f9320e3e6eb59bd5ee30eae61e8a0f57346"
+        }
+      ],
+      "credits": [
+        0,
+        524288,
+        0,
+        0,
+        524288,
+        0
+      ]
+    }
+  ],
+  "malformed": {
+    "bad": [
+      {
+        "reason": "missing right subtree",
+        "hash": "0x49c98246aac0b47492c3e9f17f260d9748ecc731f5b86d2982c4cd428a99faf1"
+      },
+      {
+        "reason": "trailing data",
+        "hash": "0x4707a42dd05c7e43f8dbd970d0d14ed7fa6a9f6de7d54cb198000bf912553723"
+      },
+      {
+        "reason": "illegal opcode",
+        "hash": "0xc61993b1e9b40724b10b3ecce82933234a6011c5f98f6ed636e0f40503629cb8"
+      },
+      {
+        "reason": "repeated pivot",
+        "hash": "0xb8be633d98ff0731ce9f87bf05240b73526a236a20098cb3a14b15c079970bee"
+      },
+      {
+        "reason": "short certificate",
+        "hash": "0x77e3873e21b70466c24f6e56d7e5413a4d66e442d6706028a93a4cb5189a8167"
+      }
+    ],
+    "credits": [
+      0,
+      524288,
+      0,
+      0,
+      524288,
+      0
+    ],
+    "reverts": [
+      {
+        "method": "candidate",
+        "actor": 2,
+        "block": 5,
+        "gas": 30384,
+        "bytes": 68,
+        "ok": false,
+        "hash": "0x1d9ac419b1129aa5bbd3a55435d68578fa16f4f2f0f3f61338af231c42c1d3a5"
+      },
+      {
+        "method": "candidate",
+        "actor": 3,
+        "block": 7,
+        "gas": 30012,
+        "bytes": 68,
+        "ok": false,
+        "hash": "0x610f8cd2135a220b7e1aa86a9bb552f2b1a719dd5a0cf077dd4df5c759f03b54"
+      },
+      {
+        "method": "close",
+        "actor": 4,
+        "block": 9,
+        "gas": 96417,
+        "bytes": 516,
+        "ok": false,
+        "hash": "0x49c98246aac0b47492c3e9f17f260d9748ecc731f5b86d2982c4cd428a99faf1"
+      },
+      {
+        "method": "close",
+        "actor": 4,
+        "block": 11,
+        "gas": 126530,
+        "bytes": 836,
+        "ok": false,
+        "hash": "0x4707a42dd05c7e43f8dbd970d0d14ed7fa6a9f6de7d54cb198000bf912553723"
+      },
+      {
+        "method": "close",
+        "actor": 4,
+        "block": 13,
+        "gas": 36189,
+        "bytes": 164,
+        "ok": false,
+        "hash": "0xc61993b1e9b40724b10b3ecce82933234a6011c5f98f6ed636e0f40503629cb8"
+      },
+      {
+        "method": "close",
+        "actor": 4,
+        "block": 15,
+        "gas": 41615,
+        "bytes": 804,
+        "ok": false,
+        "hash": "0xb8be633d98ff0731ce9f87bf05240b73526a236a20098cb3a14b15c079970bee"
+      },
+      {
+        "method": "close",
+        "actor": 4,
+        "block": 17,
+        "gas": 36240,
+        "bytes": 164,
+        "ok": false,
+        "hash": "0x77e3873e21b70466c24f6e56d7e5413a4d66e442d6706028a93a4cb5189a8167"
+      },
+      {
+        "method": "close",
+        "actor": 5,
+        "block": 19,
+        "gas": 37334,
+        "bytes": 772,
+        "ok": false,
+        "hash": "0x60681fa74c1a827fc5089e36b805a67c4568250c6bc7832d3114a2405a41fc8f"
+      },
+      {
+        "method": "close",
+        "actor": 4,
+        "block": 21,
+        "gas": 27721,
+        "bytes": 772,
+        "ok": false,
+        "hash": "0xfe8f9cb4cf58fb9a73bb75d07a364df10927b58d9aede84bda910ea505efd686"
+      },
+      {
+        "method": "withdraw",
+        "actor": 4,
+        "block": 24,
+        "gas": 25693,
+        "bytes": 4,
+        "ok": false,
+        "hash": "0x7b45e85078c38084f3fe9ab98c88b1b5bef19ec31ec25a2f903480eff9438261"
+      }
+    ]
+  },
+  "race": {
+    "lostCommit": 48195,
+    "stale": {
+      "method": "close",
+      "actor": 4,
+      "block": 6,
+      "gas": 32382,
+      "bytes": 772,
+      "ok": false,
+      "hash": "0x79a29281f55188e786f21a112d847ce2483120161e10c507228234fbbe8854d0"
+    },
+    "credits": [
+      0,
+      524288,
+      0,
+      0,
+      320399,
+      203889
+    ]
+  },
+  "timeout": {
+    "fund": 1001,
+    "credits": [
+      695,
+      0,
+      0,
+      0,
+      306,
+      0
+    ]
+  },
+  "sequences": [
+    {
+      "mode": "cover",
+      "credits": [
+        0,
+        0,
+        524288,
+        0,
+        524288,
+        0
+      ]
+    },
+    {
+      "mode": "clique",
+      "credits": [
+        0,
+        0,
+        524288,
+        0,
+        524288,
+        0
+      ]
+    }
+  ]
+}

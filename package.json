@@ -1,0 +1,13 @@
+{
+  "name": "proofbranch-course",
+  "version": "0.2.0",
+  "private": true,
+  "main": "client.cjs",
+  "scripts": {
+    "study": "node study/run.cjs && node study/stress.cjs && node study/arrivals.cjs",
+    "test": "node cases/loan.cjs && node experiment.cjs && node verification.cjs && node payout.cjs",
+    "demo": "node experiment.cjs",
+    "check": "node verification.cjs"
+  },
+  "dependencies": {"ethers":"6.15.0","ganache":"7.9.2","solc":"0.8.30"}
+}

@@ -1,0 +1,274 @@
+{
+  "labels": [
+    "仅供阅览，拒绝外借",
+    "借书证过期",
+    "已借满五册",
+    "普通书借期 28 天",
+    "教材借期 7 天",
+    "无人排队，可续借",
+    "有人排队，禁续借",
+    "本馆直接备书",
+    "跨馆调拨",
+    "服务台保留 48 小时",
+    "自助柜保留 24 小时"
+  ],
+  "tests": [
+    {
+      "id": 0,
+      "name": "普通书本馆服务台",
+      "input": {
+        "book": "regular",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": false,
+        "transfer": false,
+        "locker": false
+      },
+      "expected": {
+        "ok": true,
+        "days": 28,
+        "renewable": true,
+        "route": "local",
+        "keepHours": 48
+      },
+      "hits": [
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "id": 1,
+      "name": "普通书本馆自助柜",
+      "input": {
+        "book": "regular",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": false,
+        "transfer": false,
+        "locker": true
+      },
+      "expected": {
+        "ok": true,
+        "days": 28,
+        "renewable": true,
+        "route": "local",
+        "keepHours": 24
+      },
+      "hits": [
+        3,
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "id": 2,
+      "name": "排队教材本馆服务台",
+      "input": {
+        "book": "textbook",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": true,
+        "transfer": false,
+        "locker": false
+      },
+      "expected": {
+        "ok": true,
+        "days": 7,
+        "renewable": false,
+        "route": "local",
+        "keepHours": 48
+      },
+      "hits": [
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": 3,
+      "name": "排队教材本馆自助柜",
+      "input": {
+        "book": "textbook",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": true,
+        "transfer": false,
+        "locker": true
+      },
+      "expected": {
+        "ok": true,
+        "days": 7,
+        "renewable": false,
+        "route": "local",
+        "keepHours": 24
+      },
+      "hits": [
+        4,
+        6,
+        7,
+        10
+      ]
+    },
+    {
+      "id": 4,
+      "name": "教材跨馆服务台",
+      "input": {
+        "book": "textbook",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": false,
+        "transfer": true,
+        "locker": false
+      },
+      "expected": {
+        "ok": true,
+        "days": 7,
+        "renewable": true,
+        "route": "transfer",
+        "keepHours": 48
+      },
+      "hits": [
+        4,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "id": 5,
+      "name": "教材跨馆自助柜",
+      "input": {
+        "book": "textbook",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": false,
+        "transfer": true,
+        "locker": true
+      },
+      "expected": {
+        "ok": true,
+        "days": 7,
+        "renewable": true,
+        "route": "transfer",
+        "keepHours": 24
+      },
+      "hits": [
+        4,
+        5,
+        8,
+        10
+      ]
+    },
+    {
+      "id": 6,
+      "name": "排队普通书跨馆服务台",
+      "input": {
+        "book": "regular",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": true,
+        "transfer": true,
+        "locker": false
+      },
+      "expected": {
+        "ok": true,
+        "days": 28,
+        "renewable": false,
+        "route": "transfer",
+        "keepHours": 48
+      },
+      "hits": [
+        3,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "id": 7,
+      "name": "排队普通书跨馆自助柜",
+      "input": {
+        "book": "regular",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": true,
+        "transfer": true,
+        "locker": true
+      },
+      "expected": {
+        "ok": true,
+        "days": 28,
+        "renewable": false,
+        "route": "transfer",
+        "keepHours": 24
+      },
+      "hits": [
+        3,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": 8,
+      "name": "阅览专用书",
+      "input": {
+        "book": "reference",
+        "activeCard": true,
+        "borrowed": 4,
+        "queue": false,
+        "transfer": false,
+        "locker": false
+      },
+      "expected": {
+        "ok": false,
+        "reason": "reading-room-only"
+      },
+      "hits": [
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "name": "过期借书证",
+      "input": {
+        "book": "regular",
+        "activeCard": false,
+        "borrowed": 4,
+        "queue": false,
+        "transfer": false,
+        "locker": false
+      },
+      "expected": {
+        "ok": false,
+        "reason": "expired-card"
+      },
+      "hits": [
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "name": "已借满五册",
+      "input": {
+        "book": "regular",
+        "activeCard": true,
+        "borrowed": 5,
+        "queue": false,
+        "transfer": false,
+        "locker": false
+      },
+      "expected": {
+        "ok": false,
+        "reason": "quota"
+      },
+      "hits": [
+        2
+      ]
+    }
+  ]
+}
